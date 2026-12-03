@@ -6,6 +6,11 @@ import segitiga_siku.view
 import segitiga_kaki.view
 import segitiga_sisi.view
 import segi_lima.view
+import persegi.view
+import trapesium.view
+import jajar_genjang.view
+import segi_enam.view
+import belah_ketupat.view
 
 
 def tampilkan_menu() -> None:
@@ -18,6 +23,11 @@ def tampilkan_menu() -> None:
         print("4. Segitiga Kaki")
         print("5. Segitiga Sisi")
         print("6. Segi Lima")
+        print("7. Persegi")
+        print("8. Trapesium")
+        print("9. Jajar Genjang")
+        print("10. Segi Enam")
+        print("11. Belah Ketupat")
         print("0. Keluar")
 
         pilihan: int = int(input("Masukkan opsi: "))
